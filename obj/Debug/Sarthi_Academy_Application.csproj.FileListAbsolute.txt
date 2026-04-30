@@ -1,0 +1,163 @@
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\Sarthi_Academy_Application.exe.config
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\Sarthi_Academy_Application.exe
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\Sarthi_Academy_Application.pdb
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.Shared.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\stdole.dll
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.AssemblyReference.cache
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Accept_Payment.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Accept_Remaining_Fee.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Add_New_Admission.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Admission_List.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Batch.frm_Add_New_Batch.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Batch.frm_Batch_List.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Batch.frm_Update_Batch.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Course.frm_Add_New_Course.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Course.frm_Course_List.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Course.frm_Update_Course.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Enquiry.frm_Add_New_Enquiry.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Enquiry.frm_Enquiry_List.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Expenses.frm_Expence_List.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Expenses.frm_Expenses.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.frm_Login.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.frm_Main_Form.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Login_Users.frm_Add_Users.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Login_Users.frm_Delete_Users.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Login_Users.frm_Update_Users.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Staff.frm_Add_New_Staff.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Staff.frm_Staff_List.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Staff.Update_Staff.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Properties.Resources.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Batch_Report.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Course_Report.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Expence_Report.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Staff_Report.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Admissions_Header.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Batch_Header.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Course_Header.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Enquiry_Header.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Expence_Header.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Report_Header.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Staff_Header.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_User_Management.resources
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.GenerateResource.cache
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.CoreCompileInputs.cache
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.CopyComplete
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.exe
+D:\C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.pdb
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.AssemblyReference.cache
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Accept_Payment.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Accept_Remaining_Fee.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Add_New_Admission.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Admission_List.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Batch.frm_Add_New_Batch.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Batch.frm_Batch_List.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Batch.frm_Update_Batch.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Course.frm_Add_New_Course.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Course.frm_Course_List.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Course.frm_Update_Course.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Enquiry.frm_Add_New_Enquiry.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Enquiry.frm_Enquiry_List.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Expenses.frm_Expence_List.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Expenses.frm_Expenses.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.frm_Login.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.frm_Main_Form.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Login_Users.frm_Add_Users.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Login_Users.frm_Delete_Users.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Login_Users.frm_Update_Users.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Staff.frm_Add_New_Staff.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Staff.frm_Staff_List.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Staff.Update_Staff.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Properties.Resources.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Batch_Report.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Course_Report.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Expence_Report.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Staff_Report.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Admissions_Header.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Batch_Header.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Course_Header.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Enquiry_Header.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Expence_Header.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Report_Header.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Staff_Header.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_User_Management.resources
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.GenerateResource.cache
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.CoreCompileInputs.cache
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.exe
+D:\C# .Net\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.pdb
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.AssemblyReference.cache
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Accept_Payment.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Accept_Remaining_Fee.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Add_New_Admission.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Admission.frm_Admission_List.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Batch.frm_Add_New_Batch.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Batch.frm_Batch_List.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Batch.frm_Update_Batch.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Course.frm_Add_New_Course.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Course.frm_Course_List.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Course.frm_Update_Course.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Enquiry.frm_Add_New_Enquiry.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Enquiry.frm_Enquiry_List.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Expenses.frm_Expence_List.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Expenses.frm_Expenses.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.frm_Login.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.frm_Main_Form.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Login_Users.frm_Add_Users.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Login_Users.frm_Delete_Users.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Login_Users.frm_Update_Users.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Staff.frm_Add_New_Staff.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Staff.frm_Staff_List.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.Staff.Update_Staff.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Properties.Resources.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Batch_Report.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Course_Report.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Expence_Report.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Staff_Report.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Admissions_Header.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Batch_Header.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Course_Header.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Enquiry_Header.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Expence_Header.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Report_Header.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_Staff_Header.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.UC_Headers.UC_User_Management.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.GenerateResource.cache
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.CoreCompileInputs.cache
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.exe
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.pdb
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\Sarthi_Academy_Application.exe.config
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\Sarthi_Academy_Application.exe
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\Sarthi_Academy_Application.pdb
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.Shared.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\stdole.dll
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.CopyComplete
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.frm_Reports_Form_Menu.resources

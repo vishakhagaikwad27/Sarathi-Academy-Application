@@ -161,3 +161,6 @@ D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\
 D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\bin\Debug\stdole.dll
 D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.csproj.CopyComplete
 D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Forms.frm_Reports_Form_Menu.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Admission_Report.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Fees_Report.resources
+D:\00 C# .Net Project\Sarthi_Academy_Application\Sarthi_Academy_Application\obj\Debug\Sarthi_Academy_Application.Reports.ReportForms.frm_Monthly_Admission_Report.resources

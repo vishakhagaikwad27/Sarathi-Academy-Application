@@ -22,7 +22,7 @@ namespace Sarthi_Academy_Application.Reports.ReportForms
         {
             Sarathi_App_Shared_Content.Con_Start();
 
-            SqlDataAdapter sqlDat = new SqlDataAdapter("SP_Batch_List", Sarathi_App_Shared_Content.Con);
+            SqlDataAdapter sqlDat = new SqlDataAdapter("sp_Batch_List", Sarathi_App_Shared_Content.Con);
 
             sqlDat.SelectCommand.CommandType = CommandType.StoredProcedure;
 
@@ -35,9 +35,10 @@ namespace Sarthi_Academy_Application.Reports.ReportForms
 
             Sarathi_App_Shared_Content.Con_Stop();
 
-            Reports.CrystalReports.CR_Batch_List cr_Batch = new Reports.CrystalReports.CR_Batch_List();
+            Reports.CrystalReports.CR_Batch_List cr_Batch =
+                new Reports.CrystalReports.CR_Batch_List();
 
-            cr_Batch.Database.Tables["SP_Batch_List"].SetDataSource(dtbl);
+            cr_Batch.Database.Tables["sp_Batch_List"].SetDataSource(dtbl);
 
             crv_Batch_List.ReportSource = null;
             crv_Batch_List.ReportSource = cr_Batch;
@@ -47,9 +48,7 @@ namespace Sarthi_Academy_Application.Reports.ReportForms
         {
             Sarathi_App_Shared_Content.Con_Start();
 
-            SqlCommand cmd = new SqlCommand(
-                "SELECT DISTINCT Standard FROM Batch_Details",
-                Sarathi_App_Shared_Content.Con);
+            SqlCommand cmd = new SqlCommand("SELECT DISTINCT Standard FROM Batch_Details", Sarathi_App_Shared_Content.Con);
 
             SqlDataReader dr = cmd.ExecuteReader();
 
@@ -62,7 +61,14 @@ namespace Sarthi_Academy_Application.Reports.ReportForms
 
             dr.Close();
             Sarathi_App_Shared_Content.Con_Stop();
+
             cmb_Standard.DropDownStyle = ComboBoxStyle.DropDownList;
+        }
+
+        private void frm_Batch_Report_Load(object sender, EventArgs e)
+        {
+            Bind_Report();
+            Load_Standard();
         }
 
         private void btn_Search_Click(object sender, EventArgs e)
@@ -80,23 +86,20 @@ namespace Sarthi_Academy_Application.Reports.ReportForms
                 MessageBox.Show("Please Select Standard");
                 cmb_Standard.Focus();
                 return;
-            }
+            }   
 
             try
             {
                 Sarathi_App_Shared_Content.Con_Start();
 
-                SqlDataAdapter sqlDa = new SqlDataAdapter("dbo.SP_Batch_List",
-                    Sarathi_App_Shared_Content.Con);
+                SqlDataAdapter sqlDa = new SqlDataAdapter("dbo.sp_Batch_List", Sarathi_App_Shared_Content.Con);
 
                 sqlDa.SelectCommand.CommandType = CommandType.StoredProcedure;
 
                 // Parameters
-                sqlDa.SelectCommand.Parameters.AddWithValue("@Year",
-                    Convert.ToInt32(cmb_Year.Text));
+                sqlDa.SelectCommand.Parameters.AddWithValue("@Year", Convert.ToInt32(cmb_Year.Text));
 
-                sqlDa.SelectCommand.Parameters.AddWithValue("@Standard",
-                    cmb_Standard.Text.Trim());
+                sqlDa.SelectCommand.Parameters.AddWithValue("@Standard", cmb_Standard.Text.Trim());
 
                 DataTable dtbl = new DataTable();
                 sqlDa.Fill(dtbl);
@@ -105,10 +108,9 @@ namespace Sarthi_Academy_Application.Reports.ReportForms
 
                 if (dtbl.Rows.Count > 0)
                 {
-                    Reports.CrystalReports.CR_Batch_List cr_Batch_List =
-                        new Reports.CrystalReports.CR_Batch_List();
+                    Reports.CrystalReports.CR_Batch_List cr_Batch_List = new Reports.CrystalReports.CR_Batch_List();
 
-                    cr_Batch_List.Database.Tables["SP_Batch_List"].SetDataSource(dtbl);
+                    cr_Batch_List.Database.Tables["sp_Batch_List"].SetDataSource(dtbl);
 
                     crv_Batch_List.ReportSource = null;
                     crv_Batch_List.ReportSource = cr_Batch_List;
@@ -119,17 +121,14 @@ namespace Sarthi_Academy_Application.Reports.ReportForms
                     crv_Batch_List.ReportSource = null;
                 }
             }
+
             catch (Exception ex)
             {
                 MessageBox.Show("Error: " + ex.Message);
                 Sarathi_App_Shared_Content.Con_Stop();
             }
-        }
 
-        private void frm_Batch_Report_Load(object sender, EventArgs e)
-        {
-            Bind_Report();
-            Load_Standard();
         }
+            
     }
 }

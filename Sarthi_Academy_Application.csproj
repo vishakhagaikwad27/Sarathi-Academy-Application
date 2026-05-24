@@ -210,6 +210,12 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Reports\CrystalReports\CR_Admission_List.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CR_Admission_List.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="Reports\CrystalReports\CR_Batch_List.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
@@ -228,11 +234,28 @@
       <DependentUpon>CR_Expence_List.rpt</DependentUpon>
       <SubType>Component</SubType>
     </Compile>
+    <Compile Include="Reports\CrystalReports\CR_Fees_List.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CR_Fees_List.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\CrystalReports\CR_Monthly_Admission_List.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>CR_Monthly_Admission_List.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="Reports\CrystalReports\CR_Staff_List.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>CR_Staff_List.rpt</DependentUpon>
       <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\DataSets\DS_Admission_List.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Admission_List.xsd</DependentUpon>
     </Compile>
     <Compile Include="Reports\DataSets\DS_Batch_List.Designer.cs">
       <AutoGen>True</AutoGen>
@@ -249,10 +272,26 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>DS_Expence_List.xsd</DependentUpon>
     </Compile>
+    <Compile Include="Reports\DataSets\DS_Fees_List.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Fees_List.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\DataSets\DS_Monthly_Admission_List.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DS_Monthly_Admission_List.xsd</DependentUpon>
+    </Compile>
     <Compile Include="Reports\DataSets\DS_Staff_List.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>DS_Staff_List.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ReportForms\frm_Admission_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\ReportForms\frm_Admission_Report.Designer.cs">
+      <DependentUpon>frm_Admission_Report.cs</DependentUpon>
     </Compile>
     <Compile Include="Reports\ReportForms\frm_Batch_Report.cs">
       <SubType>Form</SubType>
@@ -271,6 +310,18 @@
     </Compile>
     <Compile Include="Reports\ReportForms\frm_Expence_Report.Designer.cs">
       <DependentUpon>frm_Expence_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ReportForms\frm_Fees_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\ReportForms\frm_Fees_Report.Designer.cs">
+      <DependentUpon>frm_Fees_Report.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\ReportForms\frm_Monthly_Admission_Report.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\ReportForms\frm_Monthly_Admission_Report.Designer.cs">
+      <DependentUpon>frm_Monthly_Admission_Report.cs</DependentUpon>
     </Compile>
     <Compile Include="Reports\ReportForms\frm_Staff_Report.cs">
       <SubType>Form</SubType>
@@ -405,6 +456,10 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <EmbeddedResource Include="Reports\CrystalReports\CR_Admission_List.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CR_Admission_List.cs</LastGenOutput>
+    </EmbeddedResource>
     <EmbeddedResource Include="Reports\CrystalReports\CR_Batch_List.rpt">
       <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
       <LastGenOutput>CR_Batch_List.cs</LastGenOutput>
@@ -417,9 +472,20 @@
       <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
       <LastGenOutput>CR_Expence_List.cs</LastGenOutput>
     </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CrystalReports\CR_Fees_List.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CR_Fees_List.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CrystalReports\CR_Monthly_Admission_List.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>CR_Monthly_Admission_List.cs</LastGenOutput>
+    </EmbeddedResource>
     <EmbeddedResource Include="Reports\CrystalReports\CR_Staff_List.rpt">
       <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
       <LastGenOutput>CR_Staff_List.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReportForms\frm_Admission_Report.resx">
+      <DependentUpon>frm_Admission_Report.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Reports\ReportForms\frm_Batch_Report.resx">
       <DependentUpon>frm_Batch_Report.cs</DependentUpon>
@@ -429,6 +495,12 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Reports\ReportForms\frm_Expence_Report.resx">
       <DependentUpon>frm_Expence_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReportForms\frm_Fees_Report.resx">
+      <DependentUpon>frm_Fees_Report.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\ReportForms\frm_Monthly_Admission_Report.resx">
+      <DependentUpon>frm_Monthly_Admission_Report.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Reports\ReportForms\frm_Staff_Report.resx">
       <DependentUpon>frm_Staff_Report.cs</DependentUpon>
@@ -466,6 +538,17 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+    <None Include="Reports\DataSets\DS_Admission_List.xsc">
+      <DependentUpon>DS_Admission_List.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\DS_Admission_List.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Admission_List.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Reports\DataSets\DS_Admission_List.xss">
+      <DependentUpon>DS_Admission_List.xsd</DependentUpon>
+    </None>
     <None Include="Reports\DataSets\DS_Batch_List.xsc">
       <DependentUpon>DS_Batch_List.xsd</DependentUpon>
     </None>
@@ -498,6 +581,28 @@
     </None>
     <None Include="Reports\DataSets\DS_Expence_List.xss">
       <DependentUpon>DS_Expence_List.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\DS_Fees_List.xsc">
+      <DependentUpon>DS_Fees_List.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\DS_Fees_List.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Fees_List.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Reports\DataSets\DS_Fees_List.xss">
+      <DependentUpon>DS_Fees_List.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\DS_Monthly_Admission_List.xsc">
+      <DependentUpon>DS_Monthly_Admission_List.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\DS_Monthly_Admission_List.xsd">
+      <SubType>Designer</SubType>
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DS_Monthly_Admission_List.Designer.cs</LastGenOutput>
+    </None>
+    <None Include="Reports\DataSets\DS_Monthly_Admission_List.xss">
+      <DependentUpon>DS_Monthly_Admission_List.xsd</DependentUpon>
     </None>
     <None Include="Reports\DataSets\DS_Staff_List.xsc">
       <DependentUpon>DS_Staff_List.xsd</DependentUpon>
